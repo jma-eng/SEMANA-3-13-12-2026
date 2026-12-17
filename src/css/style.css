@@ -1,0 +1,99 @@
+/* Estilos personalizados para SIGESTEC - Semana 4 */
+:root {
+  --sigestec-primario: #0f2942;
+  --sigestec-secundario: #0d6efd;
+  --sigestec-fondo: #f4f7fb;
+  --sigestec-superficie: #ffffff;
+  --sigestec-texto: #1e293b;
+  --sigestec-borde: #dce4ee;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--sigestec-fondo);
+  color: var(--sigestec-texto);
+  line-height: 1.6;
+}
+
+/* Encabezado y barra de navegación */
+.sigestec-header {
+  background: linear-gradient(135deg, var(--sigestec-primario), #1b4965);
+  color: #ffffff;
+  border-bottom: 4px solid var(--sigestec-secundario);
+}
+
+.sigestec-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--sigestec-borde);
+  box-shadow: 0 2px 8px rgba(15, 41, 66, 0.06);
+}
+
+/* Sección de inicio destacada */
+.sigestec-hero {
+  background-color: var(--sigestec-superficie);
+  border: 1px solid var(--sigestec-borde);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(15, 41, 66, 0.08);
+}
+
+/* Tarjetas de servicios y bloques */
+.sigestec-card {
+  border: 1px solid var(--sigestec-borde);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sigestec-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(15, 41, 66, 0.12);
+}
+
+/* Contenedor responsivo para video incrustado */
+.sigestec-video-box {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(15, 41, 66, 0.1);
+}
+
+.sigestec-video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Panel lateral complementario */
+.sigestec-aside {
+  background-color: #eef4fa;
+  border-left: 4px solid var(--sigestec-secundario);
+  border-radius: 8px;
+}
+
+/* Pie de página */
+.sigestec-footer {
+  background-color: var(--sigestec-primario);
+  color: #e2e8f0;
+}
+
+/* Adaptación específica para pantallas pequeñas */
+@media (max-width: 576px) {
+  .sigestec-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .sigestec-hero {
+    padding: 1.25rem !important;
+  }
+
+  .sigestec-btn-grupo .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}

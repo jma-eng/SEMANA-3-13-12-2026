@@ -4,113 +4,218 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SIGESTEC - Sistema Integral de Gestión de Servicios Técnicos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="src/css/style.css">
 </head>
 <body>
 
-  <header>
-    <h1>SIGESTEC</h1>
-    <p>Sistema Integral de Gestión de Servicios Técnicos para celulares, tablets y equipos informáticos</p>
+  <header class="sigestec-header py-4 text-center">
+    <div class="container">
+      <h1 class="fw-bold mb-2">SIGESTEC</h1>
+      <p class="lead mb-0">Sistema Integral de Gestión de Servicios Técnicos para celulares, tablets y equipos informáticos</p>
+    </div>
   </header>
 
-  <nav aria-label="Navegación principal">
-    <ul>
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#quienes-somos">Quiénes Somos</a></li>
-      <li><a href="#servicios-productos">Servicios o Productos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
+  <nav class="navbar navbar-expand-lg navbar-light sigestec-navbar sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand fw-semibold text-primary" href="#inicio">SIGESTEC</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuSigestec" aria-controls="menuSigestec" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuSigestec">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios-productos">Servicios o Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
 
-  <main>
-    <section id="inicio">
-      <h2>Inicio</h2>
+  <main class="container my-4">
+    <section id="inicio" class="sigestec-hero p-4 p-md-5 m-3 text-center">
       <article>
-        <h3>Presentación del Proyecto</h3>
-        <p>
+        <h2 class="h3 fw-bold mb-3">Inicio — Presentación del Proyecto</h2>
+        <p class="mb-4">
           SIGESTEC es una propuesta de sistema web orientada a centralizar y ordenar la operación
           diaria de talleres y empresas dedicadas al mantenimiento y reparación de teléfonos celulares,
           smartphones, tablets, computadoras portátiles, computadoras de escritorio y equipos
-          electrónicos relacionados. Este avance corresponde a la Semana 3 del Proyecto Integrador.
+          electrónicos relacionados. Este avance corresponde a la Semana 4 del Proyecto Integrador.
         </p>
+        <div class="d-flex flex-wrap justify-content-center gap-2 sigestec-btn-grupo">
+          <a href="#servicios-productos" class="btn btn-primary">Ver Servicios y Módulos</a>
+          <a href="#contacto" class="btn btn-outline-primary">Solicitar Información</a>
+        </div>
       </article>
     </section>
 
-    <section id="quienes-somos">
-      <h2>Quiénes Somos</h2>
-      <article>
-        <p>
-          SIGESTEC nace como un proyecto académico con proyección comercial diseñado para resolver los
-          problemas operativos habituales de los servicios técnicos mediante procesos claros, trazables
-          y orientados al control real del negocio. Muchos talleres gestionan recepciones,
-          diagnósticos, repuestos, presupuestos, entregas y garantías de forma dispersa, lo que
-          dificulta conocer el estado exacto de cada equipo y mantener un historial confiable.
-          Nuestro enfoque combina organización administrativa, buenas prácticas de seguridad de la
-          información y respeto a la privacidad de los datos personales conforme a la normativa
-          vigente, sin solicitar claves o credenciales innecesarias de acceso a los dispositivos de
-          los clientes. SIGESTEC evoluciona de forma progresiva desde su estructura HTML5 hasta una
-          aplicación web completa respaldada por arquitectura modular y base de datos relacional.
-        </p>
-        <figure>
-          <img src="src/img/celu.png" alt="Diagnóstico y mantenimiento de equipos móviles e informáticos en servicio técnico" width="500">
-          <figcaption>Entorno de soporte técnico y gestión de equipos en SIGESTEC.</figcaption>
-        </figure>
+    <section id="quienes-somos" class="py-4 m-3">
+      <h2 class="h3 fw-bold mb-3">Quiénes Somos</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-lg-7">
+          <article class="card sigestec-card p-3">
+            <div class="card-body p-2">
+              <p class="card-text mb-0">
+                SIGESTEC nace como un proyecto académico con proyección comercial diseñado para resolver los
+                problemas operativos habituales de los servicios técnicos mediante procesos claros, trazables
+                y orientados al control real del negocio. Muchos talleres gestionan recepciones,
+                diagnósticos, repuestos, presupuestos, entregas y garantías de forma dispersa, lo que
+                dificulta conocer el estado exacto de cada equipo y mantener un historial confiable.
+                Nuestro enfoque combina organización administrativa, buenas prácticas de seguridad de la
+                información y respeto a la privacidad de los datos personales conforme a la normativa
+                vigente, sin solicitar claves o credenciales innecesarias de acceso a los dispositivos de
+                los clientes. SIGESTEC evoluciona de forma progresiva desde su estructura HTML5 hasta una
+                aplicación web completa respaldada por arquitectura modular y base de datos relacional.
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-lg-5">
+          <figure class="figure w-100 mb-0">
+            <img src="src/img/celu.png" alt="Diagnóstico y mantenimiento de equipos móviles e informáticos en servicio técnico" class="figure-img img-fluid rounded shadow-sm w-100">
+            <figcaption class="figure-caption text-center">Entorno de soporte técnico y gestión de equipos en SIGESTEC.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios-productos" class="py-4 m-3">
+      <h2 class="h3 fw-bold mb-3">Servicios o Productos</h2>
+      <p class="text-muted mb-4">Alcance Funcional y Soluciones del Sistema para el control integral del taller:</p>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <article class="card sigestec-card h-100 p-3">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-semibold">Clientes, Equipos e Historial</h3>
+              <ul class="mb-0">
+                <li>Registro y control de clientes y equipos técnicos</li>
+                <li>Trazabilidad de ingresos previos e historial de servicios</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card sigestec-card h-100 p-3">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-semibold">Órdenes, Recepción y Diagnóstico</h3>
+              <ul class="mb-0">
+                <li>Gestión de órdenes de servicio técnico y recepción física</li>
+                <li>Registro de diagnóstico técnico y seguimiento operativo</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card sigestec-card h-100 p-3">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-semibold">Reparación y Mantenimiento</h3>
+              <ul class="mb-0">
+                <li>Asignación y seguimiento de reparaciones y mantenimientos</li>
+                <li>Soporte estructurado para celulares, tablets y PCs</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card sigestec-card h-100 p-3">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-semibold">Inventario, Finanzas y Garantías</h3>
+              <ul class="mb-0">
+                <li>Control de inventario, repuestos, presupuestos y pagos</li>
+                <li>Gestión de garantías, trazabilidad y reportes administrativos</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-proyecto" class="py-4 m-3">
+      <h2 class="h3 fw-bold mb-3">Video Relacionado con el Proyecto</h2>
+      <article class="card sigestec-card p-3">
+        <div class="card-body">
+          <p class="mb-3">Referencia audiovisual vinculada al mantenimiento y reparación de celulares, tablets y equipos informáticos:</p>
+          <div class="sigestec-video-box">
+            <iframe
+              src="https://www.youtube.com/embed/YXpsCf1-zSY"
+              title="Video relacionado con mantenimiento y reparación de equipos"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
       </article>
     </section>
 
-    <section id="servicios-productos">
-      <h2>Servicios o Productos</h2>
-      <article>
-        <h3>Alcance Funcional y Soluciones del Sistema</h3>
-        <ul>
-          <li>Registro y control de clientes, equipos y trazabilidad de ingresos previos</li>
-          <li>Gestión de órdenes de servicio técnico, recepción física y diagnóstico</li>
-          <li>Asignación y seguimiento de reparaciones y mantenimientos para celulares, tablets y PCs</li>
-          <li>Control de inventario, repuestos, presupuestos, pagos, garantías y reportes</li>
-        </ul>
-      </article>
-    </section>
+    <section id="contacto" class="py-4 m-3">
+      <h2 class="h3 fw-bold mb-3">Contacto</h2>
+      <div class="row g-4">
+        <div class="col-12 col-lg-7">
+          <article class="card sigestec-card p-3">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-semibold mb-3">Envíanos un mensaje</h3>
+              <form action="#" method="post">
+                <div class="mb-3">
+                  <label for="nombreContacto" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombreContacto" name="nombre" placeholder="Ingresa tu nombre" required>
+                </div>
+                <div class="mb-3">
+                  <label for="correoContacto" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="correoContacto" name="correo" placeholder="nombre@ejemplo.com" required>
+                </div>
+                <div class="mb-3">
+                  <label for="asuntoContacto" class="form-label">Asunto</label>
+                  <input type="text" class="form-control" id="asuntoContacto" name="asunto" placeholder="Consulta sobre SIGESTEC o soporte técnico" required>
+                </div>
+                <div class="mb-3">
+                  <label for="mensajeContacto" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensajeContacto" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+              </form>
+            </div>
+          </article>
+        </div>
 
-    <section id="video-proyecto">
-      <h2>Video Relacionado con el Proyecto</h2>
-      <article>
-        <p>Referencia audiovisual vinculada al mantenimiento y reparación de celulares, tablets y equipos informáticos:</p>
-        <iframe
-          width="560"
-          height="315"
-          src="https://www.youtube.com/embed/YXpsCf1-zSY"
-          title="Video relacionado con mantenimiento y reparación de equipos"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
-      </article>
-    </section>
-
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <article>
-        <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@sigestec.ec">contacto@sigestec.ec</a></p>
-        <p><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a></p>
-        <p><strong>Dirección:</strong> Quito, Pichincha, Ecuador</p>
-        <p>
-          <strong>Redes sociales:</strong>
-          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> |
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
-          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
-        </p>
-      </article>
+        <div class="col-12 col-lg-5">
+          <article class="card sigestec-card p-3 h-100">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5 card-title fw-semibold mb-3">Canales directos y redes</h3>
+                <p class="mb-2"><strong>Correo electrónico:</strong> <a href="mailto:contacto@sigestec.ec">contacto@sigestec.ec</a></p>
+                <p class="mb-2"><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a></p>
+                <p class="mb-3"><strong>Dirección:</strong> Quito, Pichincha, Ecuador</p>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="mailto:contacto@sigestec.ec" class="btn btn-outline-primary btn-sm">Correo</a>
+                <a href="https://github.com/jma-eng" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">LinkedIn</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-sm">YouTube</a>
+                <a href="https://maps.google.com/?q=Quito,Pichincha,Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">Ubicación</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
 
-  <aside>
-    <h2>Información Complementaria</h2>
-    <p><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 y sábados de 09:00 a 13:00.</p>
-    <p><strong>Aviso de privacidad:</strong> El flujo de recepción prioriza datos estrictamente operativos y protege la información personal sin almacenar claves de desbloqueo de equipos.</p>
-    <p><strong>Estado del avance:</strong> Proyecto Integrador U1 — Avance 3/16 (HTML5 semántico).</p>
-  </aside>
+  <div class="container mb-4">
+    <aside class="sigestec-aside p-3 p-md-4 m-3">
+      <h2 class="h4 fw-bold mb-2">Información Complementaria</h2>
+      <p class="mb-2"><strong>Horario de atención:</strong> Lunes a viernes de 08:30 a 18:00 y sábados de 09:00 a 13:00.</p>
+      <p class="mb-2"><strong>Aviso de privacidad:</strong> El flujo de recepción prioriza datos estrictamente operativos y protege la información personal sin almacenar claves de desbloqueo de equipos.</p>
+      <p class="mb-0"><strong>Estado del avance:</strong> Proyecto Integrador U1 — Avance 4/4 (CSS3, diseño responsivo y Bootstrap).</p>
+    </aside>
+  </div>
 
-  <footer>
-    <p>Estudiante: ALMEIDA JAUREGUI JOSE MARCELO | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+  <footer class="sigestec-footer py-4 text-center">
+    <div class="container">
+      <p class="mb-0">Estudiante: ALMEIDA JAUREGUI JOSE MARCELO | Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+    </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
